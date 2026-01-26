@@ -24,7 +24,7 @@ In VLSI (Very Large Scale Integration) design, the performance of multipliers di
 ## Methodology
 
 ### Existing Method
-A XOR-XNOR circuit provides full-swing XOR-XNOR outputs without the need for external inverters. This method uses feedback circuitry and an internal NOT gate but suffers from increased area and delay.
+An XOR-XNOR circuit provides full-swing XOR-XNOR outputs without the need for external inverters. This method uses feedback circuitry and an internal NOT gate but suffers from increased area and delay.
 
 ### Proposed Method
 The hybrid adder is designed using Shannon adder logic, focusing on reducing power consumption and propagation delay. Simulations demonstrate that this design is superior to traditional CMOS adders in terms of speed and power efficiency.
