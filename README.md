@@ -23,7 +23,7 @@ In VLSI (Very Large Scale Integration) design, the performance of multipliers di
 
 ## Methodology
 
-### Existing Method
+### Existing method
 An XOR-XNOR circuit provides full-swing XOR-XNOR outputs without the need for external inverters. This method uses feedback circuitry and an internal NOT gate but suffers from increased area and delay.
 
 ### Proposed Method
