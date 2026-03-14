@@ -76,3 +76,7 @@ This hybrid adder design could be further optimized for higher process nodes (e.
 
 ## Contributing
 Contributions, issues, and feature requests are welcome. Please follow the standard GitHub workflow for contributions.
+
+## Project report
+
+Read the [VLSI Backend report](VLSI%20Backend.pdf) for the project document.
