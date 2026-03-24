@@ -29,7 +29,7 @@ An XOR-XNOR circuit provides full-swing XOR-XNOR outputs without the need for ex
 ### Proposed method
 The hybrid adder is designed using Shannon adder logic, focusing on reducing power consumption and propagation delay. Simulations demonstrate that this design is superior to traditional CMOS adders in terms of speed and power efficiency.
 
-## Block Diagrams
+## Block diagrams
 - Shannon Adder
 - Modified Hybrid Adder
 
