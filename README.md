@@ -43,7 +43,7 @@ The hybrid adder is designed using Shannon adder logic, focusing on reducing pow
 - Multipliers in FIR filters
 - Arithmetic and logic units
 
-## Technical Specifications
+## Technical specifications
 
 ### Software requirements
 - Tanner EDA or Cadence
