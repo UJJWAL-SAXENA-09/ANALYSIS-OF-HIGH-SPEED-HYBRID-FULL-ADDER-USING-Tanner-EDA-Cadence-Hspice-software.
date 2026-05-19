@@ -3,7 +3,7 @@
 ## Overview
 This project presents a high-speed hybrid full adder design using Shannon adder logic. The goal of the project is to improve the performance of multipliers used in FIR filters in digital signal processors (DSPs) by reducing power consumption and propagation delay. The hybrid adder design achieves significant performance improvements compared to traditional CMOS designs.
 
-## Project Title
+## Project title
 **Analysis of High-Speed Hybrid Full Adder**
 
 ### Author
