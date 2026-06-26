@@ -45,7 +45,7 @@ The hybrid adder is designed using Shannon adder logic, focusing on reducing pow
 
 ## Technical Specifications
 
-### Software Requirements
+### Software requirements
 - Tanner EDA or Cadence
 - Technology files: 45nm process
 
