@@ -49,7 +49,7 @@ The hybrid adder is designed using Shannon adder logic, focusing on reducing pow
 - Tanner EDA or Cadence
 - Technology files: 45nm process
 
-### Hardware Requirements
+### Hardware requirements
 - Microsoft® Windows XP or higher
 - Intel® Pentium® 4 or equivalent processor
 - 512 MB RAM or more
