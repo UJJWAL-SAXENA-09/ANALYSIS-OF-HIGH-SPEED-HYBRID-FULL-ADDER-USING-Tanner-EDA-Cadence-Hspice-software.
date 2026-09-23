@@ -65,7 +65,7 @@ The hybrid adder is designed using Shannon adder logic, focusing on reducing pow
 ## Simulation results
 The proposed hybrid adder demonstrated lower power consumption and a better power-delay product compared to traditional CMOS designs. The design's full-swing XOR-XNOR outputs, coupled with optimized logic, reduced delay and enhanced driving capabilities.
 
-## How to Run
+## How to run
 1. Install Tanner EDA or Cadence on your system.
 2. Import the provided simulation files.
 3. Run the simulation on the 45nm technology files.
