@@ -55,7 +55,7 @@ The hybrid adder is designed using Shannon adder logic, focusing on reducing pow
 - 512 MB RAM or more
 - 100 MB disk space
 
-## Learning Outcomes
+## Learning outcomes
 - Understanding of Digital Electronics and Combinational Circuits
 - Knowledge of different types of Adders (Shannon adder, hybrid adders)
 - Importance of Transistor-level design and MOS fundamentals
