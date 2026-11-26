@@ -71,7 +71,7 @@ The proposed hybrid adder demonstrated lower power consumption and a better powe
 3. Run the simulation on the 45nm technology files.
 4. Analyze the results for power consumption and propagation delay.
 
-## Future Scope
+## Future scope
 This hybrid adder design could be further optimized for higher process nodes (e.g., 7nm or 5nm), and its application could be expanded to other areas such as low-power arithmetic circuits and real-time embedded systems.
 
 ## Contributing
